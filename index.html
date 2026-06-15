@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="meta-title">Raja Karuparthi | Software Engineer Portfolio</title>
+    <meta name="description"
+        content="Portfolio and resume of Raja Karuparthi, Software Engineer. Specializing in Full Stack Development, Cloud Infrastructure, and AI Integrations.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Background Decorators -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Raja<span class="logo-accent">.K /&gt;</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button id="mobile-menu-toggle" class="btn-icon mobile-toggle" aria-label="Open menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Raja<span class="logo-accent">.K /&gt;</span>
+            </a>
+            <button id="mobile-menu-close" class="btn-icon" aria-label="Close menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <nav class="drawer-links">
+            <a href="#home" class="drawer-link">Home</a>
+            <a href="#about" class="drawer-link">About</a>
+            <a href="#experience" class="drawer-link">Experience</a>
+            <a href="#skills" class="drawer-link">Skills</a>
+            <a href="#projects" class="drawer-link">Projects</a>
+            <a href="#contact" class="drawer-link">Contact</a>
+        </nav>
+    </div>
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-animated">
+                        <span class="badge-dot"></span>
+                        Available for Opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        Building Resilient <br>
+                        <span class="text-gradient">Digital Solutions</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong id="hero-name">Raja Karuparthi</strong>, a Software Engineer with 10 years of experience designing and delivering enterprise applications, microservices, and AI-powered engineering agents.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                            aria-label="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                            aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:rajapkaruparthi@outlook.com" class="social-link dynamic-email-link"
+                            aria-label="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card-wrapper">
+                        <div class="visual-card">
+                            <div class="visual-card-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="visual-card-title">terminal.js</span>
+                            </div>
+                            <div class="visual-card-body">
+                                <span class="code-line"><span class="code-keyword">const</span> developer = {</span>
+                                <span class="code-line indent"><span class="code-property">name</span>: <span
+                                        class="code-string" id="code-name">'Raja Karuparthi'</span>,</span>
+                                <span class="code-line indent"><span class="code-property">role</span>: <span
+                                        class="code-string">'Software Engineer'</span>,</span>
+                                <span class="code-line indent"><span class="code-property">skills</span>: [<span
+                                        class="code-string">'Java'</span>, <span class="code-string">'Spring Boot'</span>, <span class="code-string">'Kafka'</span>, <span
+                                        class="code-string">'AI Engineering'</span>],</span>
+                                <span class="code-line indent"><span class="code-property">passions</span>: [<span
+                                        class="code-string">'Clean Code'</span>, <span class="code-string">'AI
+                                        Integration'</span>, <span class="code-string">'Automation'</span>]</span>
+                                <span class="code-line">};</span>
+                                <span class="code-line"></span>
+                                <span class="code-line"><span class="code-keyword">function</span> <span
+                                        class="code-function">solveProblems</span>() {</span>
+                                <span class="code-line indent"><span class="code-keyword">return</span> <span
+                                        class="code-string">'elegant & scalable code'</span>;</span>
+                                <span class="code-line">}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About/Bio Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Brief Bio</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text card-glass">
+                        <p>
+                            I am a Software Engineer with 10 years of experience designing and delivering enterprise applications, microservices, distributed systems, and cloud-native solutions. Based in <span id="bio-location">Dallas, Texas</span>, I specialize in architecting high-volume, event-driven platforms and integrating AI-powered engineering agents to optimize productivity.
+                        </p>
+                        <p>
+                            With deep expertise in the Java ecosystem (Spring Boot, Spring Cloud, Hibernate, JPA) alongside Kafka, Redis, Oracle, and AWS, I build scalable systems that handle high throughput. I have a proven track record of modernizing legacy architectures and deploying robust pipelines that streamline business-critical operations.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">20+</span>
+                                <span class="stat-label">Production Services</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100+</span>
+                                <span class="stat-label">TPS Handled</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section (Experience Timeline) -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">My Journey</span>
+                    <h2 class="section-title">Work Experience</h2>
+                </div>
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card card-glass">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Software Engineer</h3>
+                                    <span class="timeline-company">Verizon</span>
+                                </div>
+                                <span class="timeline-date">Jul 2022 - Present</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Architecting and developing enterprise-grade microservices for Revenue Assurance (REVO) and Mobile Telephone Application System (MTAS) platforms. Built event-driven systems processing 100+ TPS, modernized legacy systems to Spring Boot 3.x, designed secure REST APIs, and automated operations using Python.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">Oracle</span>
+                                <span class="tag">Redis</span>
+                                <span class="tag">Kafka</span>
+                                <span class="tag">IBM MQ</span>
+                                <span class="tag">Apache Camel</span>
+                                <span class="tag">Python</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card card-glass">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Full Stack Developer</h3>
+                                    <span class="timeline-company">SaaS Solutions Co.</span>
+                                </div>
+                                <span class="timeline-date">2019 - 2022</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Developed multi-tenant SaaS features for core enterprise portals. Collaborated with designers to deliver smooth interactive workflows, decreasing user friction by 25%. Streamlined server-side data loading pipelines using Redis caching and database indexing.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Node.js</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">Redis</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card card-glass">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Software Engineer Intern</h3>
+                                    <span class="timeline-company">CloudTech Systems</span>
+                                </div>
+                                <span class="timeline-date">2016 - 2019</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Assisted in migrating legacy monolithic APIs to AWS microservices. Developed unit test suites achieving over 90% code coverage. Created bash scripting utilities to automate routine environment synchronization tasks.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">AWS Lambda</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Skills Matrix -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Expertise</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+
+                <div class="skills-filter-container">
+                    <button class="btn-tab active" data-skill-cat="all">All Skills</button>
+                    <button class="btn-tab" data-skill-cat="frontend">Frontend</button>
+                    <button class="btn-tab" data-skill-cat="backend">Backend</button>
+                    <button class="btn-tab" data-skill-cat="devops">DevOps & Cloud</button>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Java / Spring Boot -->
+                    <div class="skill-card card-glass" data-skill-cat="backend">
+                        <div class="skill-info">
+                            <div class="skill-name">
+                                <i data-lucide="coffee" class="skill-icon"></i>
+                                Java / Spring Boot
+                            </div>
+                            <span class="skill-pct">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Microservices & Kafka -->
+                    <div class="skill-card card-glass" data-skill-cat="backend">
+                        <div class="skill-info">
+                            <div class="skill-name">
+                                <i data-lucide="git-branch" class="skill-icon"></i>
+                                Microservices & Kafka
+                            </div>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <!-- AI Engineering -->
+                    <div class="skill-card card-glass" data-skill-cat="backend">
+                        <div class="skill-info">
+                            <div class="skill-name">
+                                <i data-lucide="cpu" class="skill-icon"></i>
+                                AI Engineering & RAG
+                            </div>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-card card-glass" data-skill-cat="backend">
+                        <div class="skill-info">
+                            <div class="skill-name">
+                                <i data-lucide="database" class="skill-icon"></i>
+                                Oracle, PostgreSQL, Redis
+                            </div>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps -->
+                    <div class="skill-card card-glass" data-skill-cat="devops">
+                        <div class="skill-info">
+                            <div class="skill-name">
+                                <i data-lucide="cloud" class="skill-icon"></i>
+                                AWS, Docker, CI/CD
+                            </div>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-card card-glass" data-skill-cat="frontend">
+                        <div class="skill-info">
+                            <div class="skill-name">
+                                <i data-lucide="layers" class="skill-icon"></i>
+                                React, Angular, JavaScript
+                            </div>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">My Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="projects-filter-container">
+                    <button class="btn-tab active" data-filter="all">All Projects</button>
+                    <button class="btn-tab" data-filter="webapp">Web Apps</button>
+                    <button class="btn-tab" data-filter="devops">DevOps</button>
+                    <button class="btn-tab" data-filter="cli">CLI Tools</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 (Resume Analyzer) -->
+                    <div class="project-card card-glass" data-proj-cat="webapp">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/project-resume-analyzer.png"
+                                alt="Resume Analyzer UI Dashboard Preview" class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/rajakaruparthi/60day_sprint/resume-analyzer" target="_blank"
+                                    class="project-overlay-link" aria-label="View Github Repository">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="http://localhost:4200" target="_blank" class="project-overlay-link"
+                                    aria-label="View Live App">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-badge">Web Application</span>
+                                <div class="project-links-inline">
+                                    <a href="https://github.com/rajakaruparthi/60day_sprint/resume-analyzer"
+                                        target="_blank" aria-label="Github"><i data-lucide="github"></i></a>
+                                    <a href="http://localhost:4200" target="_blank" aria-label="Live Demo"><i
+                                            data-lucide="external-link"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">AI Resume Analyzer & Scorer</h3>
+                            <p class="project-desc">
+                                A full-stack application that analyzes uploaded resumes and rates them against standard
+                                job parameters. Provides categorized scores (Strengths and Areas for Improvement) via
+                                clean charts.
+                            </p>
+                            <div class="project-tags">
+                                <span>Angular</span>
+                                <span>Java Spring Boot</span>
+                                <span>PostgreSQL</span>
+                                <span>LLM API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 (DevOps Platform) -->
+                    <div class="project-card card-glass" data-proj-cat="devops">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/project-devops-platform.png"
+                                alt="DevOps Dashboard Infrastructure Preview" class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/rajakaruparthi/60day_sprint/devops" target="_blank"
+                                    class="project-overlay-link" aria-label="View Github Repository">
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-badge">Infrastructure</span>
+                                <div class="project-links-inline">
+                                    <a href="https://github.com/rajakaruparthi/60day_sprint/devops" target="_blank"
+                                        aria-label="Github"><i data-lucide="github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">Terraform & Container Orchestration</h3>
+                            <p class="project-desc">
+                                Infrastructure as Code scripting to provision load balancers, container registries, and
+                                VPC configurations. Includes automated shell integration deployment scripts.
+                            </p>
+                            <div class="project-tags">
+                                <span>Terraform</span>
+                                <span>AWS</span>
+                                <span>Docker</span>
+                                <span>Bash Scripting</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 (CLI Tool) -->
+                    <div class="project-card card-glass" data-proj-cat="cli">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/project-cli-tool.png" alt="Command Line Chatbot Interface Preview"
+                                class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/rajakaruparthi/openai_cli" target="_blank"
+                                    class="project-overlay-link" aria-label="View Github Repository">
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-badge">CLI / Python</span>
+                                <div class="project-links-inline">
+                                    <a href="https://github.com/rajakaruparthi/openai_cli" target="_blank"
+                                        aria-label="Github"><i data-lucide="github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">OpenAI Terminal Assistant</h3>
+                            <p class="project-desc">
+                                Command-line utility to interact directly with OpenAI's model interfaces from the
+                                console. Features context-retentive prompt chat, token-counting indicators, and markdown
+                                syntax rendering.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>OpenAI API</span>
+                                <span>CLI Interface</span>
+                                <span>Token Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Connection</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info card-glass">
+                        <h3>Let's talk about your next project</h3>
+                        <p>
+                            I'm open to discussing full-time opportunities, consulting roles, or freelance work. Reach
+                            out, and let's explore how we can collaborate.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="method-icon-wrapper">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-title">Email Me</span>
+                                    <a href="mailto:rajapkaruparthi@outlook.com" class="method-link dynamic-email-link"
+                                        id="contact-email">rajapkaruparthi@outlook.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="method-icon-wrapper">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-title">Call Me</span>
+                                    <a href="tel:508-406-8278" class="method-link" id="contact-phone">508-406-8278</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="method-icon-wrapper">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-title">Location</span>
+                                    <span class="method-text" id="contact-location">Dallas, TX</span>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="method-icon-wrapper">
+                                    <i data-lucide="globe"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-title">Status</span>
+                                    <span class="method-text">Open for new roles</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 <span id="footer-name">Raja Karuparthi</span>. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"><i data-lucide="github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i
+                        data-lucide="linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
