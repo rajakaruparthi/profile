@@ -11,7 +11,7 @@ set -euo pipefail
 # ---------- Defaults ----------
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 KEY="/Users/rajakaruparthi/60day_sprint/raja_test.pem"
-USER="ubuntu"
+USER="ec2-user"
 TARGET_DIR="~/portfolio"
 PORT="8888"
 
@@ -22,8 +22,9 @@ while [[ $# -gt 0 ]]; do
     --host)       HOST="$2"; shift 2 ;;
     --key)        KEY="$2"; shift 2 ;;
     --user)       USER="$2"; shift 2 ;;
+    --port)       PORT="$2"; shift 2 ;;
     -h|--help)
-      echo "Usage: ./deploy-portfolio.sh --host <ec2-ip> [--key <path-to-pem>] [--user <username>]"
+      echo "Usage: ./deploy-portfolio.sh --host <ec2-ip> [--key <path-to-pem>] [--user <username>] [--port <port>]"
       exit 0
       ;;
     *) echo "❌ Unknown argument: $1" >&2; exit 1 ;;
@@ -83,26 +84,32 @@ ssh -i "$KEY" "${USER}@${HOST}" "
   tar -xzf portfolio.tar.gz
   rm -f portfolio.tar.gz
 
-  # Find and terminate any existing instance of server.py running on Port 8888
+  # Check if port is privileged (<=1024)
+  SUDO_CMD=\"\"
+  if [ \"${PORT}\" -le 1024 ]; then
+    SUDO_CMD=\"sudo -E\"
+  fi
+
+  # Find and terminate any existing instance of server.py running on Port
   echo 'Stopping any existing portfolio server running on port ${PORT}...'
-  PID=\$(lsof -t -i:${PORT} || true)
+  PID=\$(sudo lsof -t -i:${PORT} || true)
   if [[ ! -z \"\$PID\" ]]; then
     echo \"Killing process \$PID...\"
-    kill -9 \$PID || true
+    sudo kill -9 \$PID || true
   fi
 
   # Start the Python server in the background using nohup
   echo 'Starting portfolio Python server in the background...'
-  nohup python3 server.py > server.log 2>&1 &
+  PORT=${PORT} nohup \$SUDO_CMD python3 server.py > server.log 2>&1 &
 
   # Wait a moment to verify startup
   sleep 2
   
   # Check if server is running
-  if lsof -i:${PORT} > /dev/null; then
+  if sudo lsof -i:${PORT} > /dev/null; then
     echo '🎉 Portfolio server is running successfully on port ${PORT}!'
   else
-    echo '❌ Error: Portfolio server failed to start. Check remote logs at $TARGET_DIR/server.log'
+    echo '❌ Error: Portfolio server failed to start. Check remote logs at \$TARGET_DIR/server.log'
     cat server.log
     exit 1
   fi

@@ -174,37 +174,6 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach(section => sectionObserver.observe(section));
 
 
-    /* ==========================================================================
-       SKILLS PROGRESS BARS ANIMATION
-       ========================================================================== */
-    const skillsSection = document.getElementById('skills');
-    const progressFills = document.querySelectorAll('.progress-fill');
-
-    // Reset fills to 0 initially
-    progressFills.forEach(fill => {
-        const targetPct = fill.style.width;
-        fill.setAttribute('data-target-width', targetPct);
-        fill.style.width = '0%';
-    });
-
-    const skillsObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Animate bars to targets
-                progressFills.forEach(fill => {
-                    const targetWidth = fill.getAttribute('data-target-width');
-                    fill.style.width = targetWidth;
-                });
-                // Once animated, disconnect observer to avoid repeats
-                skillsObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.15 });
-
-    if (skillsSection) {
-        skillsObserver.observe(skillsSection);
-    }
-
 
     /* ==========================================================================
        SKILLS FILTERING MATRIX

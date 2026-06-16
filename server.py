@@ -3,7 +3,7 @@ import socketserver
 import json
 import os
 
-PORT = 8888
+PORT = int(os.environ.get("PORT", 8888))
 DIRECTORY = os.path.dirname(os.path.abspath(__file__))
 
 class CustomHandler(http.server.SimpleHTTPRequestHandler):
